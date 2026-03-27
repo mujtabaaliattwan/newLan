@@ -1,0 +1,5 @@
+{
+  "name": "LAN Messenger",
+  "description": "A local area network real-time messaging app using Node.js, Socket.io, and React.",
+  "requestFramePermissions": []
+}
